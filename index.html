@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cutform · AI 视频剪辑 Skill | 田丰豪</title>
-<meta name="description" content="拆解参考片节奏，填入产品名称，预览一支带字幕的产品短片。田丰豪的内容增长工具作品。">
+<title>Cutform · AI 视频复刻与剪辑 Skill | 田丰豪</title>
+<meta name="description" content="选一条参考视频，输入产品名和卖点，复刻原片节奏，预览自己的产品短片并导出分镜与字幕。">
 <meta name="theme-color" content="#f7f7f2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23fa572e' d='M11 4H24L12 36H0ZM26 4H39L27 36H14Z'/%3E%3C/svg%3E">
 <link href="style.css" rel="stylesheet">
@@ -16,9 +16,9 @@
 <main>
 <section id="studio">
 <div class="intro">
-<div class="eyebrow"><i></i> AI 视频剪辑 Skill <span>/</span> 交互演示</div>
-<h1>借用镜头节奏，<br>讲你的<span>产品故事。</span></h1>
-<p>从一条喜欢的视频开始。拆解镜头节奏，填入产品名和卖点，再预览带字幕的产品短片。</p>
+<div class="eyebrow"><i></i> AI 视频复刻与剪辑 Skill <span>/</span> 交互演示</div>
+<h1>复刻视频节奏，<br>做你的<span>产品短片。</span></h1>
+<p>选一条想模仿的短视频，用文字输入产品名和卖点。Cutform 会按原片节奏编排字幕，用示例动画预览你的 10 秒产品短片。</p>
 <div class="actions"><button class="primary" id="sample">用示例体验 <b>↗</b></button><button id="upload"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 15v5h16v-5M12 16V3m-6 6 6-6 6 6"/></svg>选择本地视频</button></div>
 <input type="file" accept="video/*" id="file" hidden>
 <small id="privacy">仅在本地处理 · 无需登录 · 不调用付费接口</small>
@@ -36,14 +36,14 @@
 </div>
 </section>
 <section id="about">
-<div class="head"><h2>从参考片到剪辑方案</h2><span>01 — 03</span></div>
+<div class="head"><h2>一条露营 Vlog，怎么改成相机广告？</h2><span>01 — 03</span></div>
 <div class="steps">
-<article><em>01</em><h3>拆解节奏</h3><p>先看观众在哪一秒被吸引，再看产品何时出现。示例按三段分镜演示，本地视频按画面变化估算切点。</p></article>
-<article><em>02</em><h3>改写产品文案</h3><p>每次只填一项。产品名必填，卖点选填。弹窗会展示三段字幕，你可以逐句修改，再决定如何收尾。</p></article>
-<article><em>03</em><h3>预览与交付</h3><p>用动态样片检查字幕节奏，导出 SRT 字幕和 JSON 分镜。即梦生成和 CapCut 合成均为流程模拟。</p></article>
+<article><em>01</em><h3>选一条参考视频</h3><p>示例用日落开场，2.5 秒切到湖边帐篷，7 秒进入星空。也可以选择自己的视频，在本机估算切点。</p></article>
+<article><em>02</em><h3>用文字介绍产品</h3><p>输入「山野相机」和「一键记录星空轨迹」。把开头改成「今晚，怎么拍下星轨？」，让观众带着问题看下去。</p></article>
+<article><em>03</em><h3>预览你的产品短片</h3><p>镜头切到帐篷时出现卖点，夜空下露出品牌名。切换参考片对比节奏，确认后下载 SRT 字幕和 JSON 分镜。</p></article>
 </div>
-<details><summary>为什么做这个工具？</summary><p>做海外短视频时，运营同学经常收藏一条好视频，却很难把“想要这种感觉”讲给剪辑师听。Cutform 把这句话拆成可修改的时间点、画面和字幕。比如一条 10 秒的露营视频，前 2.5 秒用日落吸引注意，接着给出使用场景，最后 3 秒留给品牌名。换一个产品，也能复用这份节奏。</p></details>
-<details><summary>这份演示实际运行了什么？</summary><p>浏览器用 Canvas 绘制原创样片，也可在本机读取视频时长和低分辨率采样帧。演示只提取时间结构，不识别对白或画面语义。预览使用内置插画与填写的文字，不会上传你的原片，也不生成真实产品素材。仓库中的 Skill 可配合支持视频理解的助手使用。</p></details>
+<details><summary>Skill 能复刻什么？</summary><p>在支持视频理解的助手中，Cutform 会分析原片怎样吸引注意、何时切换场景、如何收尾，再为你的产品重写画面和字幕。比如把露营 Vlog 改成相机广告时，可以保留从黄昏到深夜的顺序，把搭帐篷换成架好相机、按下快门，最后展示星轨。</p></details>
+<details><summary>这份演示实际运行了什么？</summary><p>浏览器用 Canvas 绘制原创样片，也可在本机读取视频时长和低分辨率采样帧。演示只提取时间结构，不识别对白或画面语义。预览使用内置插画与填写的文字，不会上传你的原片，不调用即梦或 CapCut，也不导出 MP4。</p></details>
 </section>
 </main>
 <footer><span>Cutform　/　田丰豪 Howie Tian</span><a href="https://howie123773.github.io/" target="_blank" rel="noopener">个人作品集 ↗</a></footer>

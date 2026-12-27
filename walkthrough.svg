@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif">
-<title>Cutform 演示，拆解参考片、填入产品名、生成字幕预览</title>
+<title>Cutform · 复刻视频节奏，把露营 Vlog 改成相机广告</title>
 <defs>
  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#488a90"/><stop offset=".64" stop-color="#ffc389"/><stop offset="1" stop-color="#ec7245"/></linearGradient>
  <linearGradient id="eve" x2="0" y2="1"><stop stop-color="#0b1832"/><stop offset="1" stop-color="#338095"/></linearGradient>
@@ -15,9 +15,9 @@
 </defs>
 <rect width="1100" height="440" rx="24" fill="#f5f5ef"/>
 <g fill="#142523"><path d="M56 61h15L59 94H44ZM77 61h15L80 94H65Z" fill="#fa572e"/><text x="100" y="90" font-size="34" letter-spacing="-1" font-weight="800">Cutform</text>
-<text x="48" y="163" font-size="38" font-weight="720">AI 视频剪辑 Skill</text>
-<text x="48" y="207" font-size="20">从参考片到产品短片</text>
-<g font-size="17"><text x="48" y="292">01　拆解镜头节奏</text><text x="48" y="329">02　填入产品名称与卖点</text><text x="48" y="366">03　预览成片，导出字幕</text></g></g>
+<text x="48" y="163" font-size="38" font-weight="720">复刻视频节奏</text>
+<text x="48" y="207" font-size="20">把露营 Vlog 改成你的相机广告</text>
+<g font-size="17"><text x="48" y="292">01　选择想模仿的短视频</text><text x="48" y="329">02　用文字输入产品名和卖点</text><text x="48" y="366">03　预览模拟短片，导出字幕</text></g></g>
 <rect x="32" y="270" width="5" height="26" fill="#fb572e"><animate attributeName="y" values="270;307;344;270" keyTimes="0;0.3;0.68;1" calcMode="discrete" dur="9s" repeatCount="indefinite"/></rect>
 <g transform="translate(462 47)">
 <rect width="584" height="346" rx="17" fill="#16211f"/>
