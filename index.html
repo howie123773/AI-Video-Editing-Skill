@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cutform · AI 视频剪辑 Skill | 田丰豪</title>
+<meta name="description" content="拆解参考片节奏，填入产品名称，预览一支带字幕的产品短片。田丰豪的内容增长工具作品。">
+<meta name="theme-color" content="#f7f7f2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23fa572e' d='M11 4H24L12 36H0ZM26 4H39L27 36H14Z'/%3E%3C/svg%3E">
+<link href="style.css" rel="stylesheet">
+<script src=".agents/skills/cutform/plan.js" defer></script>
+<script src="film.js" defer></script><script src="studio.js" defer></script>
+</head>
+<body>
+<header><nav><a class="logo" href="./" aria-label="Cutform 首页"><svg viewBox="0 0 48 36" width="41" aria-hidden="true"><path fill="#fa572e" d="M11 1H25L13 35H0ZM29 1H43L31 35H17Z"/></svg>Cutform</a><div><a href="#about">项目说明</a><a href="https://github.com/howie123773/AI-Video-Editing-Skill" target="_blank" rel="noopener">GitHub ↗</a></div></nav></header>
+<main>
+<section id="studio">
+<div class="intro">
+<div class="eyebrow"><i></i> AI 视频剪辑 Skill <span>/</span> 交互演示</div>
+<h1>借用镜头节奏，<br>讲你的<span>产品故事。</span></h1>
+<p>从一条喜欢的视频开始。拆解镜头节奏，填入产品名和卖点，再预览带字幕的产品短片。</p>
+<div class="actions"><button class="primary" id="sample">用示例体验 <b>↗</b></button><button id="upload"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 15v5h16v-5M12 16V3m-6 6 6-6 6 6"/></svg>选择本地视频</button></div>
+<input type="file" accept="video/*" id="file" hidden>
+<small id="privacy">仅在本地处理 · 无需登录 · 不调用付费接口</small>
+<div id="output" hidden><button id="edit">修改分镜</button><button id="srt">下载字幕 ↓</button><button id="json">下载分镜 ↓</button></div>
+<div id="status" role="status"></div>
+</div>
+<div class="player" id="player">
+<div class="bar"><span id="label">参考片 · 山野日记</span><span id="format">16:9　/　10 秒</span></div>
+<div class="screen"><canvas width="1280" height="720" id="film" aria-label="山野日记，三段原创动态插画"></canvas><video id="local" hidden muted playsinline></video>
+<button id="overlay" aria-label="播放参考片"><svg viewBox="0 0 32 32" width="26" fill="currentColor"><path d="M8 4 28 16 8 28Z"/></svg></button>
+</div>
+<div class="controls"><button id="toggle" aria-label="播放或暂停">▶</button><time id="time">00:00.0</time><span>/</span><time id="duration">00:10.0</time><button id="switch" hidden>看参考片</button><button id="full" aria-label="全屏预览"><svg viewBox="0 0 24 24" width="19" stroke="currentColor" stroke-width="2" fill="none"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button></div>
+<div id="track"><div id="strips"></div><div id="cursor"></div><input id="seek" aria-label="播放进度" type="range" min="0" max="1000" step="1" value="0"></div>
+<div class="labels" id="labels"></div>
+</div>
+</section>
+<section id="about">
+<div class="head"><h2>从参考片到剪辑方案</h2><span>01 — 03</span></div>
+<div class="steps">
+<article><em>01</em><h3>拆解节奏</h3><p>先看观众在哪一秒被吸引，再看产品何时出现。示例按三段分镜演示，本地视频按画面变化估算切点。</p></article>
+<article><em>02</em><h3>改写产品文案</h3><p>每次只填一项。产品名必填，卖点选填。弹窗会展示三段字幕，你可以逐句修改，再决定如何收尾。</p></article>
+<article><em>03</em><h3>预览与交付</h3><p>用动态样片检查字幕节奏，导出 SRT 字幕和 JSON 分镜。即梦生成和 CapCut 合成均为流程模拟。</p></article>
+</div>
+<details><summary>为什么做这个工具？</summary><p>做海外短视频时，运营同学经常收藏一条好视频，却很难把“想要这种感觉”讲给剪辑师听。Cutform 把这句话拆成可修改的时间点、画面和字幕。比如一条 10 秒的露营视频，前 2.5 秒用日落吸引注意，接着给出使用场景，最后 3 秒留给品牌名。换一个产品，也能复用这份节奏。</p></details>
+<details><summary>这份演示实际运行了什么？</summary><p>浏览器用 Canvas 绘制原创样片，也可在本机读取视频时长和低分辨率采样帧。演示只提取时间结构，不识别对白或画面语义。预览使用内置插画与填写的文字，不会上传你的原片，也不生成真实产品素材。仓库中的 Skill 可配合支持视频理解的助手使用。</p></details>
+</section>
+</main>
+<footer><span>Cutform　/　田丰豪 Howie Tian</span><a href="https://howie123773.github.io/" target="_blank" rel="noopener">个人作品集 ↗</a></footer>
+<dialog id="modal" aria-labelledby="title"><form id="wizard">
+<div class="bar"><span id="step"></span><button id="close" type="button" aria-label="关闭">×</button></div>
+<h2 id="title"></h2><p id="hint"></p><div id="fields"></div>
+<div class="row"><button type="button" id="back">上一步</button><button type="submit" class="primary" id="next">下一步 →</button></div>
+</form></dialog>
+</body></html>
